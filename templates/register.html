@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Create account{% endblock %}
+{% block content %}
+<h1>Create account</h1>
+<form method="post">
+  <label for="username">Username</label>
+  <input id="username" name="username" autocomplete="username" minlength="3" maxlength="50" required autofocus>
+
+  <label for="password">Password <span class="hint">(8 characters or more)</span></label>
+  <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+
+  <button type="submit">Create account</button>
+</form>
+<p class="alt">Already registered? <a href="{{ url_for('login') }}">Log in</a></p>
+{% endblock %}
